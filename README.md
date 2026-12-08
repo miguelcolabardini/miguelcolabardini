@@ -1,39 +1,37 @@
 # Miguel Colabardini
 
-### Technology Entrepreneur | Software Developer | Product Builder
+### Technology & Product Builder
 
-I'm a technology enthusiast and entrepreneur focused on building digital products, developing software, and turning ideas into real-world solutions.
+Interested in technology, entrepreneurship, and building digital products that solve real problems.
 
-Currently building **Web to Work**, an initiative focused on developing SaaS solutions, with **Web Rex** as its first product.
+I'm currently building **Web to Work**, an entrepreneurial project focused on SaaS solutions. Its first product is **Web Rex**, a platform developed for the despachante sector.
 
-## Areas of Interest
+### Skills & Technologies
 
-- Software Development
-- SaaS & Startups
-- Artificial Intelligence
-- Automation & APIs
-- Data Analysis & Business Intelligence
-- Product Development
-
-## Technologies & Tools
-
-- HTML, CSS, JavaScript
-- Python
-- APIs
-- n8n
-- Supabase & Firebase
+**Strong knowledge**
+- HTML and CSS
+- SQL and Databases
 - Power BI
-- Base44 & Lovable
+- APIs and Integrations
+- n8n and Make
+- Base44 and Lovable
+- Claude Code
 
-## Current Project
+**Practical experience**
+- Supabase and Firebase
+- Data Analysis
+- Git and GitHub
 
-### Web to Work
+**Basic knowledge**
+- JavaScript
 
-Building technology solutions to solve real business problems and create scalable digital products.
+### Current Project
 
-**First product:** [Web Rex](https://despachantewebrex.com)
+**WebExprex** — SaaS platform for the despachante sector, developed as the first product of Web to Work.
 
-## Connect with me
+Website: https://despachantewebrex.com
+
+### Connect with me
 
 - [LinkedIn](https://www.linkedin.com/in/miguel-colabardini-011ab0367/)
 - [GitHub](https://github.com/miguelcolabardini)
